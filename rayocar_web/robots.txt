@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rayocar-web.onrender.com/sitemap.xml
